@@ -1,4 +1,3 @@
-## Recipe: Integrating React Components from `nbn-react-components` into Legacy Web Applications
 
 This guide helps you integrate a React component from the `nbn-react-components` library into a legacy web application, be it PHP, Java, Python, or any other server-side rendering mechanism.
 
