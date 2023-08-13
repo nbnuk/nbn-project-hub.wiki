@@ -4,13 +4,27 @@ This guide helps you integrate a React component from the `nbn-react-components`
 
 ### Steps
 
-1. **Generate the UMD Build File**:
-    - Navigate to the `nbn-react-components` directory.
-    - Run the build command:
-    ```bash
-    yarn build
-    ```
-    - Upon successful build, you'll find the UMD build file at `dist/nbnReactComponents.umd.js`.
+1. **Acquire the UMD Build File**:
+   
+    - **If you've just developed a new component or made changes**:
+        - Navigate to the `nbn-react-components` directory.
+        - Run the build command:
+        ```bash
+        yarn build
+        ```
+        - Once the build is complete, locate the UMD build file at `dist/nbnReactComponents.umd.js`.
+        - Manually copy this file to a suitable location in your legacy project, say `assets/js/`.
+    
+    - **If you're using the published package from npm**:
+        - Install the `@nbnuk/nbn-react-components` package from npm.
+        ```bash
+        npm install @nbnuk/nbn-react-components
+        ```
+        - After installation, locate the UMD build file inside your `node_modules/@nbnuk/nbn-react-components/dist/nbnReactComponents.umd.js`.
+        - Manually copy this file to a suitable location in your legacy project, like `assets/js/`.
+
+Choose the appropriate sub-step based on your situation.
+
 
 2. **Copy the UMD File to Your Legacy Project**:
     - Manually copy the file `dist/nbnReactComponents.umd.js` from the `nbn-react-components` directory to a suitable location in your legacy project, say `assets/js/`.
