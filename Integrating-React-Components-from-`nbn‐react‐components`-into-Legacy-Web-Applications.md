@@ -67,8 +67,8 @@ Here's a complete example of how your HTML might look when integrating the React
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Load React and ReactDOM from CDN -->
-    <script src="https://unpkg.com/react@17/umd/react.production.min.js"></script>
-    <script src="https://unpkg.com/react-dom@17/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
 
     <!-- Load the UMD build of your React component library -->
     <script src="assets/js/nbnReactComponents.umd.js"></script>
