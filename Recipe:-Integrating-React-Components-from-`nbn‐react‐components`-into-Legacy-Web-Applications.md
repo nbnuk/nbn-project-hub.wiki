@@ -32,8 +32,8 @@ Choose the appropriate sub-step based on your situation.
 3. **Include React and ReactDOM:**
    - Before including your component, ensure you've loaded React and ReactDOM as they are peer dependencies.
 ```
-<script src="https://unpkg.com/react@17/umd/react.production.min.js"></script>
-<script src="https://unpkg.com/react-dom@17/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
 ```
 
 4. **Include the UMD Build of Your React Component:**
