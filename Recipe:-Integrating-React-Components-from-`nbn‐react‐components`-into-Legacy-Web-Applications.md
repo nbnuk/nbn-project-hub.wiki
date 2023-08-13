@@ -1,0 +1,76 @@
+## Recipe: Integrating React Components from `nbn-react-components` into Legacy Web Applications
+
+This guide helps you integrate a React component from the `nbn-react-components` library into a legacy web application, be it PHP, Java, Python, or any other server-side rendering mechanism.
+
+
+### Steps
+
+1. **Generate the UMD Build File**:
+    - Navigate to the `nbn-react-components` directory.
+    - Run the build command:
+    ```bash
+    yarn build
+    ```
+    - Upon successful build, you'll find the UMD build file at `dist/nbnReactComponents.umd.js`.
+
+2. **Copy the UMD File to Your Legacy Project**:
+    - Manually copy the file `dist/nbnReactComponents.umd.js` from the `nbn-react-components` directory to a suitable location in your legacy project, say `assets/js/`.
+
+3. **Include React and ReactDOM:**
+   - Before including your component, ensure you've loaded React and ReactDOM as they are peer dependencies.
+```
+<script src="https://unpkg.com/react@17/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@17/umd/react-dom.production.min.js"></script>
+```
+
+4. **Include the UMD Build of Your React Component:**
+   
+```
+<script src="assets/js/nbnReactComponents.umd.js"></script>
+```
+
+5. **Render the React Component:**
+    - In your HTML, create a placeholder element where the React component will be mounted.
+```
+<div id="my-react-component"></div>
+```
+    - Use a script to render the React component inside the placeholder.
+```
+<script>
+    const MyComponent = window.nbnReactComponents.MyComponent;
+    ReactDOM.render(<MyComponent />, document.getElementById('my-react-component'));
+</script>
+```
+
+### Example Final HTML
+
+Here's a complete example of how your HTML might look when integrating the React component:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Load React and ReactDOM from CDN -->
+    <script src="https://unpkg.com/react@17/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@17/umd/react-dom.production.min.js"></script>
+
+    <!-- Load the UMD build of your React component library -->
+    <script src="assets/js/nbnReactComponents.umd.js"></script>
+ 
+    <title>Legacy Web Page with React Component</title>
+</head>
+<body>
+    <!-- Placeholder for React component -->
+    <div id="my-react-component"></div>
+
+
+    <!-- Render the React component -->
+    <script>
+        const MyComponent = window.nbnReactComponents.MyComponent;
+        ReactDOM.render(<MyComponent />, document.getElementById('my-react-component'));
+    </script>
+</body>
+</html>
