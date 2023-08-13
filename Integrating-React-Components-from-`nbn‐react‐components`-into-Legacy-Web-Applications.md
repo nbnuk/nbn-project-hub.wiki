@@ -36,7 +36,7 @@ Choose the appropriate sub-step based on your situation.
 <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
 ```
 
-4. **Include the UMD Build of Your React Component:**
+4. **Include the UMD Build of the NBN React Components:**
    
 ```
 <script src="assets/js/nbnReactComponents.umd.js"></script>
@@ -45,13 +45,17 @@ Choose the appropriate sub-step based on your situation.
 5. **Render the React Component:**
     - In your HTML, create a placeholder element where the React component will be mounted.
 ```
-<div id="my-react-component"></div>
+<div id="button-container"></div>
 ```
-    - Use a script to render the React component inside the placeholder.
+ - Use a script to render the React component inside the placeholder.   
+
 ```
 <script>
-    const MyComponent = window.nbnReactComponents.MyComponent;
-    ReactDOM.render(<MyComponent />, document.getElementById('my-react-component'));
+    const Button = window.nbnReactComponents.Button;
+    ReactDOM.render(
+      React.createElement(Button, { label: 'Click Me' }),
+      document.getElementById('button-container')
+    );
 </script>
 ```
 
@@ -77,13 +81,16 @@ Here's a complete example of how your HTML might look when integrating the React
 </head>
 <body>
     <!-- Placeholder for React component -->
-    <div id="my-react-component"></div>
+    <div id="button-container"></div>
 
 
     <!-- Render the React component -->
     <script>
-        const MyComponent = window.nbnReactComponents.MyComponent;
-        ReactDOM.render(<MyComponent />, document.getElementById('my-react-component'));
+        const Button = window.nbnReactComponents.Button;
+        ReactDOM.render(
+         React.createElement(Button, { label: 'Click Me' }),
+         document.getElementById('button-container')
+       );
     </script>
 </body>
 </html>
