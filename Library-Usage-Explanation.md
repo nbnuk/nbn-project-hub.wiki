@@ -5,3 +5,6 @@ Zod is a TypeScript-first schema declaration and validation library that is incr
 
 ## useSWR
 useSWR is a React hook library designed for efficient and fast data fetching. It returns three values: data, error, and a revalidate function, which can be used to manually trigger a revalidation. useSWR automatically handles loading state, meaning you don't have to manage a separate loading state yourself. It also provides functionalities such as revalidation on focus, automatic retries, and dependency management, which help in handling different aspects of data fetching in a React application with ease and efficiency.
+
+## Tailwind CSS
+Tailwind CSS is a utility-first CSS framework that enables rapid prototyping and development by applying utility classes directly to HTML elements. It promotes the creation of reusable components, reduces the need to jump between files, and ensures a consistent design system by allowing customization of design tokens. Additionally, it includes tools for optimizing the final CSS output and integrating with popular build tools, making it a versatile choice for modern web development.
