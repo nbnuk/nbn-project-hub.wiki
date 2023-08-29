@@ -1,4 +1,6 @@
-# Tutorial: The Generic "fetcher" Function in /src/lib/fetcher.ts
+# Tutorial: A Generic "fetcher" Function 
+
+(See /src/lib/fetcher.ts)
 
 
 When working with APIs in a React application, it is common to have components that fetch data from an API and then display that data. Often, the code for fetching data and handling errors is similar across different components. This leads to code duplication and makes the application harder to maintain.
