@@ -4,4 +4,6 @@
 * [Library Usage Explanation](https://github.com/nbnuk/nbn-project-hub/wiki/Library-Usage-Explanation)
 
 ## Developer Guides
+* 
+* [Tutorial: Developer guide to using the NBN Atlas API](https://github.com/nbnuk/nbn-project-hub/wiki/Developer-guide-to-using-the-API)
 * [Tutorial: A Generic "fetcher" Function](https://github.com/nbnuk/nbn-project-hub/wiki/Tutorial:-A-Generic-%22fetcher%22-Function)
